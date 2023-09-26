@@ -1,5 +1,8 @@
-# 1.heading 1
-B division exploration
-## 1.1.heading 2
+# 1.Heading 1
+|sl.no|Name|Division|
+|---|---|---|
+|1|Mahantesh|B|
+|2|Sanketa|B|
+## 1.1.Heading 2
 what to do next 
-### 1.2. heading 3
+### 1.2. Heading 3
